@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Bolão do Boquinha | Brasil x Marrocos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="match-card">
+        <header class="match-header">
+            <h1>Bolão do Boquinha | Brasil x Marrocos</h1>
+        </header>
+
+        <section class="match-content">
+            <p class="competition">Copa do Mundo da FIFA 2026™ · Sáb., 13/06, 19:00</p>
+
+            <div class="teams-row" aria-label="Brasil contra Marrocos">
+                <div class="team">
+                    <span class="flag">
+                        <img src="https://flagcdn.com/w80/br.png" alt="Bandeira do Brasil">
+                    </span>
+                    <span class="team-name">Brasil</span>
+                </div>
+                <span class="versus">x</span>
+                <div class="team">
+                    <span class="flag">
+                        <img src="https://flagcdn.com/w80/ma.png" alt="Bandeira do Marrocos">
+                    </span>
+                    <span class="team-name">Marrocos</span>
+                </div>
+            </div>
+
+            <p class="group-info">Fase de grupos · Grupo C</p>
+
+            <div class="divider"></div>
+
+            <button class="watch-button" type="button" disabled>
+                <span class="play-icon">▣</span>
+                Opções para assistir
+            </button>
+
+            <div class="preview-row">
+                <span>Prévia da partida</span>
+                <span class="story-thumb">HISTÓRIA DO JOGO</span>
+            </div>
+
+            <section class="bet-panel" aria-labelledby="tituloAposta">
+                <div class="bet-heading">
+                    <div>
+                        <p class="eyebrow">Bolão do Boquinha</p>
+                        <h2 id="tituloAposta">Faça sua aposta</h2>
+                    </div>
+                    <span class="price">R$ 20,00</span>
+                </div>
+
+                <div class="payout-info">
+                    <strong>Prêmio do apostador: 80% do valor arrecadado.</strong>
+                    <span>Os 20% restantes ficam para a banca.</span>
+                </div>
+
+                <div class="form-grid">
+                    <label class="field">
+                        Nome completo
+                        <input type="text" id="nomeApostador" placeholder="Ex: Carlos Eduardo" autocomplete="off">
+                    </label>
+
+                    <label class="field">
+                        Telefone / WhatsApp
+                        <input type="tel" id="telefone" placeholder="(11) 98765-4321" autocomplete="off">
+                    </label>
+                </div>
+
+                <div class="score-box">
+                    <label class="score-field">
+                        Brasil
+                        <input type="number" id="placarBrasil" min="0" max="30" inputmode="numeric" placeholder="2">
+                    </label>
+                    <span class="score-separator">x</span>
+                    <label class="score-field">
+                        Marrocos
+                        <input type="number" id="placarMarrocos" min="0" max="30" inputmode="numeric" placeholder="1">
+                    </label>
+                </div>
+
+                <div class="selected-score" id="placarSelecionado">Palpite: informe o placar</div>
+
+                <div class="rule-card" id="avisoRegra">
+                    Cada placar exato permite no máximo 2 apostas iguais.
+                </div>
+
+                <div class="recent-bets">
+                    <h3>Placares já escolhidos</h3>
+                    <div class="score-list" id="listaPlacares">
+                        <span class="empty-list">Carregando apostas...</span>
+                    </div>
+                </div>
+
+                <button class="confirm-button" id="btnApostar">
+                    Confirmar aposta - R$ 20,00
+                </button>
+
+                <div id="statusMsg" class="status-msg">
+                    Preencha seus dados e informe um placar, exemplo: 2 x 1.
+                </div>
+            </section>
+        </section>
+
+        <footer>
+            <span>De acordo com o Horário de Brasília</span>
+            <span>Feedback</span>
+        </footer>
+    </main>
+
+    <div class="pix-modal" id="pixModal" aria-hidden="true">
+        <div class="pix-modal-backdrop" data-close-pix></div>
+        <section class="pix-modal-card" role="dialog" aria-modal="true" aria-labelledby="pixModalTitle">
+            <button class="pix-close" type="button" id="fecharPixModal" aria-label="Fechar modal de pagamento">×</button>
+            <p class="eyebrow">Pagamento Pix</p>
+            <h2 id="pixModalTitle">Finalize sua aposta</h2>
+            <p class="pix-receiver">Recebedor: <strong>CHRISTOF KAUAN</strong></p>
+            <p class="pix-summary" id="pixResumo">Valor: R$ 20,00</p>
+            <label class="pix-copy-field">
+                Pix copia e cola
+                <input id="pixCopiaCola" type="text" readonly value="00020101021126440014br.gov.bcb.pix0122christofkaua@gmail.com5204000053039865802BR5923CHRISTOF K S NASCIMENTO6008SAO LUIS62070503***6304C8E7">
+            </label>
+            <button class="copy-pix-button" id="copiarPix" type="button">Copiar código Pix</button>
+            <label class="receipt-upload">
+                Anexar comprovante (imagem ou PDF)
+                <input id="comprovantePix" type="file" accept="image/*,.pdf,application/pdf">
+            </label>
+            <p class="receipt-file-name" id="nomeComprovante">Nenhum arquivo selecionado.</p>
+            <button class="send-receipt-button" id="enviarComprovante" type="button" disabled>Enviar comprovante</button>
+            <p class="pix-copy-status" id="pixCopyStatus" aria-live="polite"></p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
